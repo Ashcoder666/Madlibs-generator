@@ -1,0 +1,4 @@
+Today, I went to the {place} to buy a {adjective} {noun}.  
+On the way, I saw a {animal} {verb_ing} in the middle of the road!  
+I quickly {verb_past} to avoid it, but then I slipped on a {food}.  
+It was the {adjective2} day ever!
